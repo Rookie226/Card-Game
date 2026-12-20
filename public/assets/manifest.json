@@ -2,6 +2,7 @@
   "assets": {
     "cardArtPattern": "cards/art/{id}.png",
     "realmArtAtlas": "cards/realm-artwork-atlas.png",
+    "spellArtAtlas": "cards/card-type-artwork-atlas.png",
     "backgrounds": [],
     "textures": [],
     "models": [],

@@ -1,15 +1,17 @@
 import * as THREE from 'three';
 
 const realms = {
-  deva: { label: 'DEVA REALM', color: '#d7ad55', fill: '#352817', crop: [111, 39, 301, 210] },
-  asura: { label: 'ASURA REALM', color: '#e35837', fill: '#351815', crop: [485, 39, 301, 210] },
-  human: { label: 'HUMAN REALM', color: '#67a9e7', fill: '#172b3d', crop: [860, 39, 301, 210] },
-  animal: { label: 'ANIMAL REALM', color: '#83c756', fill: '#1e3219', crop: [111, 514, 301, 210] },
-  ghost: { label: 'GHOST / PRETA REALM', color: '#bd75e5', fill: '#291d38', crop: [485, 514, 301, 210] },
-  hell: { label: 'HELL REALM', color: '#f07b32', fill: '#3b1d12', crop: [860, 514, 301, 210] }
+  deva: { label: 'DEVA REALM', color: '#d7ad55', fill: '#352817', crop: [111, 39, 301, 210], spellCrop: [31, 514, 220, 172] },
+  asura: { label: 'ASURA REALM', color: '#e35837', fill: '#351815', crop: [485, 39, 301, 210], spellCrop: [286, 514, 220, 172] },
+  human: { label: 'HUMAN REALM', color: '#67a9e7', fill: '#172b3d', crop: [860, 39, 301, 210], spellCrop: [539, 514, 220, 172] },
+  animal: { label: 'ANIMAL REALM', color: '#83c756', fill: '#1e3219', crop: [111, 514, 301, 210], spellCrop: [793, 514, 220, 172] },
+  ghost: { label: 'GHOST / PRETA REALM', color: '#bd75e5', fill: '#291d38', crop: [485, 514, 301, 210], spellCrop: [1041, 514, 220, 172] },
+  hell: { label: 'HELL REALM', color: '#f07b32', fill: '#3b1d12', crop: [860, 514, 301, 210], spellCrop: [1296, 514, 220, 172] }
 };
 const artAtlas = new Image();
 artAtlas.src = '/assets/cards/realm-artwork-atlas.png';
+const spellAtlas = new Image();
+spellAtlas.src = '/assets/cards/card-type-artwork-atlas.png';
 
 function realmFor(card) {
   const value = (card.realm || '').toLowerCase();
@@ -48,9 +50,12 @@ export class CardMesh extends THREE.Group {
     const draw = () => {
       ctx.fillStyle = realm.fill;
       ctx.fillRect(0, 0, 512, 768);
-      if (artAtlas.complete && artAtlas.naturalWidth) {
-        const [sx, sy, sw, sh] = realm.crop;
-        ctx.drawImage(artAtlas, sx, sy, sw, sh, 18, 142, 476, 276);
+      const isSpell = card.type === 'Spell';
+      const artwork = isSpell ? spellAtlas : artAtlas;
+      const crop = isSpell ? realm.spellCrop : realm.crop;
+      if (artwork.complete && artwork.naturalWidth) {
+        const [sx, sy, sw, sh] = crop;
+        ctx.drawImage(artwork, sx, sy, sw, sh, 18, 142, 476, 276);
       } else {
         ctx.fillStyle = realm.color;
         ctx.fillRect(18, 142, 476, 276);
@@ -69,7 +74,7 @@ export class CardMesh extends THREE.Group {
       ctx.fillText(card.name, 38, 52, 432);
       ctx.font = 'bold 17px Arial';
       ctx.fillStyle = realm.color;
-      ctx.fillText(`${(card.type || 'UNIT').toUpperCase()}  ·  ${realm.label}`, 38, 84, 432);
+      ctx.fillText(`${isSpell ? 'SPELL' : 'UNIT'}  ·  ${realm.label}`, 38, 84, 432);
       const entries = [['GOOD', card.cost?.Good, '#e2bd79'], ['BAD', card.cost?.Bad, '#e7785b'], ['NEUTRAL', card.cost?.Neutral, '#7ebacc']].filter(x => x[1]);
       let costX = 38;
       for (const [label, value, color] of entries) {
@@ -83,11 +88,11 @@ export class CardMesh extends THREE.Group {
         costX += label === 'NEUTRAL' ? 121 : 96;
       }
       ctx.fillStyle = '#10141ddd';
-      ctx.fillRect(18, 426, 476, 144);
+      ctx.fillRect(18, 426, 476, isSpell ? 194 : 144);
       ctx.fillStyle = realm.color;
       ctx.font = 'bold 22px Georgia';
       ctx.textAlign = 'left';
-      ctx.fillText(card.ability?.name || (card.type === 'Spell' ? 'Spell' : 'Ability'), 38, 460, 438);
+      ctx.fillText(card.ability?.name || (isSpell ? 'Spell Effect' : 'Ability'), 38, 460, 438);
       ctx.fillStyle = '#eee5d4';
       ctx.font = '19px Arial';
       const words = (card.ability?.text || card.flavour || 'No ability text').split(/\s+/);
@@ -108,10 +113,13 @@ export class CardMesh extends THREE.Group {
       ctx.fillStyle = '#e2bd79';
       ctx.font = 'bold 20px Arial';
       ctx.fillText(`RARITY · ${(card.rarity || 'COMMON').toUpperCase()}`, 38, 626, 430);
-      if (card.type === 'Spell') {
-        ctx.fillStyle = '#f3eee4';
-        ctx.font = 'bold 26px Arial';
-        ctx.fillText('SPELL', 38, 698);
+      if (isSpell) {
+        ctx.fillStyle = realm.color;
+        ctx.font = 'bold 28px Georgia';
+        ctx.fillText('✦  SPELL EFFECT', 38, 698);
+        ctx.fillStyle = '#eee5d4';
+        ctx.font = '18px Arial';
+        ctx.fillText('Cast from hand · resolves immediately', 38, 729, 430);
       } else {
         ctx.fillStyle = '#f3eee4';
         ctx.font = 'bold 26px Arial';
@@ -120,9 +128,11 @@ export class CardMesh extends THREE.Group {
       }
     };
     draw();
-    if (!artAtlas.complete) {
-      artAtlas.addEventListener('load', draw, { once: true });
-      artAtlas.addEventListener('error', draw, { once: true });
+    for (const atlas of [artAtlas, spellAtlas]) {
+      if (!atlas.complete) {
+        atlas.addEventListener('load', draw, { once: true });
+        atlas.addEventListener('error', draw, { once: true });
+      }
     }
     const texture = new THREE.CanvasTexture(canvas);
     const label = new THREE.Mesh(new THREE.PlaneGeometry(1.08, 1.62), new THREE.MeshBasicMaterial({ map: texture }));
