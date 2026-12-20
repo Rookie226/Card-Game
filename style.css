@@ -3,3 +3,5 @@
 .slot-ui{position:absolute;z-index:3;left:50%;bottom:9px;transform:translateX(-50%);display:none;align-items:center;gap:8px;padding:7px 10px;background:#111d;border:1px solid #a88b57;border-radius:4px}.slot-ui.active{display:flex}.slot-ui span{font-size:9px;letter-spacing:.12em;color:#e7cf9e;margin-right:4px}.slot-ui button{padding:6px 12px;background:#c7a265}.slot-ui button:disabled{opacity:.4;cursor:not-allowed}
 
 .attack-selected{display:none;width:100%;margin-bottom:6px;background:#675b43;color:#f4e5c3}.attack-selected.active{display:block}.handcard.selected{border-color:#efce83;box-shadow:0 0 0 2px #efce8350;transform:translateY(-3px)}
+
+.mechanic-icon{width:15px;height:15px;vertical-align:-3px;margin-right:3px}.hud span .mechanic-icon{width:13px;height:13px}

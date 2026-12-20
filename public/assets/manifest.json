@@ -1,3 +1,17 @@
 {
-  "assets": {"cardArtPattern":"cards/art/{id}.png","backgrounds":[],"textures":[],"models":[],"audio":[],"ui":[],"fonts":[]}
+  "assets": {
+    "cardArtPattern": "cards/art/{id}.png",
+    "backgrounds": [],
+    "textures": [],
+    "models": [],
+    "audio": [],
+    "ui": [
+      "ui/icons/karma-good.svg",
+      "ui/icons/karma-bad.svg",
+      "ui/icons/health.svg",
+      "ui/icons/attack.svg",
+      "ui/icons/turn.svg"
+    ],
+    "fonts": []
+  }
 }
