@@ -101,6 +101,13 @@ function render() {
   document.querySelector('#turn').textContent = Math.ceil(game.state.turn / 2);
   document.querySelector('#handcount').textContent = `(${player.hand.length})`;
   document.querySelector('#end').disabled = locked || game.state.winner !== null;
+  const turnState = document.querySelector('#turn-state');
+  const turnHelp = document.querySelector('#turn-help');
+  const turnSteps = document.querySelector('#turn-steps');
+  const winner = game.state.winner;
+  turnState.textContent = winner !== null ? (winner === 0 ? 'VICTORY' : 'DEFEAT') : (locked ? 'OPPONENT TURN' : 'YOUR TURN');
+  turnHelp.textContent = winner !== null ? 'The duel is over.' : (locked ? 'The AI is resolving its actions…' : selectedCard ? (selectedData?.type === 'Spell' ? 'Choose a target or click the selected spell again to cast.' : 'Choose an open slot on your side.') : selected !== null ? 'Unit selected. Choose a target with the board card, or cancel by selecting it again.' : 'Play up to one unit and one spell, then attack with ready units.');
+  turnSteps.innerHTML = `<span>UNITS ${game.state.unitsPlayed}/${rules.unitsPerTurn}</span><span>SPELLS ${game.state.spellsPlayed}/${rules.spellsPerTurn}</span><span>READY ATTACKS ${player.field.filter(unit => unit?.canAttack).length}</span>`;
 
   const hand = document.querySelector('#hand');
   const handCards = player.hand.map(id => cards.find(card => card.id === id)).filter(Boolean);
@@ -123,7 +130,7 @@ function render() {
     button.classList.toggle('active', button.dataset.handFilter === handFilter);
     button.onclick = () => { handFilter = button.dataset.handFilter; render(); };
   });
-  document.querySelector('#log').textContent = game.state.log.slice(-3).join(' · ');
+  document.querySelector('#log').textContent = game.state.log.slice(-5).join('\n');
 
   hand.querySelectorAll('.handcard').forEach(element => {
     element.onclick = () => {
@@ -166,8 +173,6 @@ document.querySelector('#end').onclick = async () => {
   game.endTurn();
   render();
   await ai.takeTurn();
-  render();
-  if (game.state.winner === null) game.endTurn();
   locked = false;
   render();
 };
