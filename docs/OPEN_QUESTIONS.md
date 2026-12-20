@@ -10,3 +10,6 @@
 - **Incomplete intents:** Cure and Nullify descriptions are blank; several intent labels/columns are malformed. Keep source values in reference JSON; no executable behavior.
 - **Realms, intents, keywords:** Spreadsheet mechanics appear unfinished. Feature flags are off by default; card faction types still work from the DOCX.
 - **Abilities:** Some ability targets or duration details are underspecified. Defaults are implemented in the ability registry and can be changed there.
+
+- **New realm roster:** Six five-card starter rosters were added on request. Their realm labels are thematic classifications only; the spreadsheet realm feature flag remains off, and card text uses already implemented effects. Realm-specific extra victory points, discard, scaling, resource drain, and resurrection remain unimplemented.
+

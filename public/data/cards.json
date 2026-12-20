@@ -2,22 +2,768 @@
   "game": "Karma CCG: The Sri Lankan Mythology Card Game",
   "source": "Card Game Project.docx",
   "cards": [
-    {"id":"yaksha-warrior","name":"Yaksha Warrior","type":"Human","cost":{"Good":2},"attack":3,"life":5,"ability":{"name":"Shield Wall","text":"+2 Life to all friendly human cards in the same row."},"rarity":"Common","flavour":"The Yaksha warriors of ancient [Country] were known for their bravery and martial prowess."},
-    {"id":"vedda-hunter","name":"Vedda Hunter","type":"Human","cost":{"Good":1},"attack":2,"life":4,"ability":{"name":"Tracking","text":"Move an opponent's card to a different row."},"rarity":"Common","flavour":"The Vedda people of [Country] have lived in harmony with nature for centuries, and their hunters are renowned for their skill."},
-    {"id":"natha-deviyo","name":"Natha Deviyo","type":"Angel","cost":{"Good":5},"attack":5,"life":7,"ability":{"name":"Healing Touch","text":"Restore 2 Life to all friendly cards."},"rarity":"Common","flavour":"Natha Deviyo is the guardian deity of [Country], and her touch is said to bring healing and protection."},
-    {"id":"maha-brahma","name":"Maha Brahma","type":"Angel","cost":{"Good":4},"attack":4,"life":6,"ability":{"name":"Creation","text":"Summon a 2/2 human card."},"rarity":"Common","flavour":"Maha Brahma is the creator deity of the Hindu pantheon, and his power is said to bring forth new life."},
-    {"id":"mara","name":"Mara","type":"Demon","cost":{"Bad":5},"attack":6,"life":8,"ability":{"name":"Temptation","text":"Move an opponent's card to a different row, and reduce its attack by 2."},"rarity":"Common","flavour":"Mara is the embodiment of desire and temptation, and his whispers can lead even the strongest wills astray."},
-    {"id":"yakkha","name":"Yakkha","type":"Demon","cost":{"Bad":4},"attack":5,"life":7,"ability":{"name":"Fear","text":"Reduce the attack of all opponent's cards by 1."},"rarity":"Common","flavour":"The Yakkha are a type of demon from [Country] mythology, feared for their cruelty and malevolence."},
-    {"id":"preta","name":"Preta","type":"Ghost","cost":{"Neutral":2},"attack":3,"life":5,"ability":{"name":"Possession","text":"Take control of an opponent's card."},"rarity":"Common","flavour":"The Preta are a type of ghost from Sri Lankan mythology, said to haunt the living and seek revenge."},
-    {"id":"bhuta","name":"Bhuta","type":"Ghost","cost":{"Neutral":3},"attack":4,"life":6,"ability":{"name":"Haunting","text":"Move an opponent's card to a different row, and reduce its life by 1."},"rarity":"Common","flavour":"The Bhuta are a type of ghost from [Country] mythology, said to haunt specific locations and cause mischief."},
-    {"id":"pirith-nulaya","name":"Pirith Nulaya","type":"Spell","cost":{"Good":2},"ability":{"name":"Heal","text":"Restore 3 life points to all friendly cards."},"rarity":"Common","flavour":"The Pirith Nulaya is a sacred scripture that brings peace and healing to those who hear it."},
-    {"id":"mangala-yantra","name":"Mangala Yantra","type":"Spell","cost":{"Good":1},"ability":{"name":"Bless","text":"Give a friendly card a +1 attack and +1 life boost for 1 turn."},"rarity":"Common","flavour":"The Mangala Yantra is a symbol of good fortune and prosperity, bringing blessings to those who possess it."},
-    {"id":"yakshas-fury","name":"Yaksha's Fury","type":"Spell","cost":{"Bad":2},"ability":{"name":"Damage","text":"Deal 2 damage to all opponent's cards."},"rarity":"Common","flavour":"The Yaksha warriors are known for their ferocity in battle, striking fear into the hearts of their enemies."},
-    {"id":"rakshas-curse","name":"Raksha's Curse","type":"Spell","cost":{"Bad":1},"ability":{"name":"Curse","text":"Reduce an opponent's card's life by 2 for 1 turn."},"rarity":"Common","flavour":"The Raksha demons are feared for their ability to cast curses that bring harm to their enemies."},
-    {"id":"mayas-illusion","name":"Maya's Illusion","type":"Spell","cost":{"Neutral":1},"ability":{"name":"Swap","text":"Swap the positions of two cards on the field."},"rarity":"Common","flavour":"The Maya are known for their ability to create powerful illusions, confusing and disorienting their enemies."},
-    {"id":"nagas-blessing","name":"Naga's Blessing","type":"Spell","cost":{"Neutral":1},"ability":{"name":"Shield","text":"Give a friendly card a shield, absorbing 1 damage."},"rarity":"Common","flavour":"The Naga spirits are known for their ability to grant blessings and protection to those who seek their help."},
-    {"id":"ravanas-sword","name":"Ravana's Sword","type":"Demon","cost":{"Bad":3},"attack":7,"life":10,"ability":{"name":"Strike","text":"Deal 3 damage to an opponent's card."},"rarity":"Rare"},
-    {"id":"kalis-blessing","name":"Kali's Blessing","type":"Spell","cost":{"Good":2},"ability":{"name":"Heal","text":"Heal 5 life points to all friendly cards."},"rarity":"Super Rare"},
-    {"id":"buddhas-enlightenment","name":"Buddha's Enlightenment","type":"Spell","cost":{"Good":8},"ability":{"name":"Victory","text":"Win the game immediately."},"rarity":"Ultra Rare"}
+    {
+      "id": "yaksha-warrior",
+      "name": "Yaksha Warrior",
+      "type": "Human",
+      "cost": {
+        "Good": 2
+      },
+      "attack": 3,
+      "life": 5,
+      "ability": {
+        "name": "Shield Wall",
+        "text": "+2 Life to all friendly human cards in the same row."
+      },
+      "rarity": "Common",
+      "flavour": "The Yaksha warriors of ancient [Country] were known for their bravery and martial prowess."
+    },
+    {
+      "id": "vedda-hunter",
+      "name": "Vedda Hunter",
+      "type": "Human",
+      "cost": {
+        "Good": 1
+      },
+      "attack": 2,
+      "life": 4,
+      "ability": {
+        "name": "Tracking",
+        "text": "Move an opponent's card to a different row."
+      },
+      "rarity": "Common",
+      "flavour": "The Vedda people of [Country] have lived in harmony with nature for centuries, and their hunters are renowned for their skill."
+    },
+    {
+      "id": "natha-deviyo",
+      "name": "Natha Deviyo",
+      "type": "Angel",
+      "cost": {
+        "Good": 5
+      },
+      "attack": 5,
+      "life": 7,
+      "ability": {
+        "name": "Healing Touch",
+        "text": "Restore 2 Life to all friendly cards."
+      },
+      "rarity": "Common",
+      "flavour": "Natha Deviyo is the guardian deity of [Country], and her touch is said to bring healing and protection."
+    },
+    {
+      "id": "maha-brahma",
+      "name": "Maha Brahma",
+      "type": "Angel",
+      "cost": {
+        "Good": 4
+      },
+      "attack": 4,
+      "life": 6,
+      "ability": {
+        "name": "Creation",
+        "text": "Summon a 2/2 human card."
+      },
+      "rarity": "Common",
+      "flavour": "Maha Brahma is the creator deity of the Hindu pantheon, and his power is said to bring forth new life."
+    },
+    {
+      "id": "mara",
+      "name": "Mara",
+      "type": "Demon",
+      "cost": {
+        "Bad": 5
+      },
+      "attack": 6,
+      "life": 8,
+      "ability": {
+        "name": "Temptation",
+        "text": "Move an opponent's card to a different row, and reduce its attack by 2."
+      },
+      "rarity": "Common",
+      "flavour": "Mara is the embodiment of desire and temptation, and his whispers can lead even the strongest wills astray."
+    },
+    {
+      "id": "yakkha",
+      "name": "Yakkha",
+      "type": "Demon",
+      "cost": {
+        "Bad": 4
+      },
+      "attack": 5,
+      "life": 7,
+      "ability": {
+        "name": "Fear",
+        "text": "Reduce the attack of all opponent's cards by 1."
+      },
+      "rarity": "Common",
+      "flavour": "The Yakkha are a type of demon from [Country] mythology, feared for their cruelty and malevolence."
+    },
+    {
+      "id": "preta",
+      "name": "Preta",
+      "type": "Ghost",
+      "cost": {
+        "Neutral": 2
+      },
+      "attack": 3,
+      "life": 5,
+      "ability": {
+        "name": "Possession",
+        "text": "Take control of an opponent's card."
+      },
+      "rarity": "Common",
+      "flavour": "The Preta are a type of ghost from Sri Lankan mythology, said to haunt the living and seek revenge."
+    },
+    {
+      "id": "bhuta",
+      "name": "Bhuta",
+      "type": "Ghost",
+      "cost": {
+        "Neutral": 3
+      },
+      "attack": 4,
+      "life": 6,
+      "ability": {
+        "name": "Haunting",
+        "text": "Move an opponent's card to a different row, and reduce its life by 1."
+      },
+      "rarity": "Common",
+      "flavour": "The Bhuta are a type of ghost from [Country] mythology, said to haunt specific locations and cause mischief."
+    },
+    {
+      "id": "pirith-nulaya",
+      "name": "Pirith Nulaya",
+      "type": "Spell",
+      "cost": {
+        "Good": 2
+      },
+      "ability": {
+        "name": "Heal",
+        "text": "Restore 3 life points to all friendly cards."
+      },
+      "rarity": "Common",
+      "flavour": "The Pirith Nulaya is a sacred scripture that brings peace and healing to those who hear it."
+    },
+    {
+      "id": "mangala-yantra",
+      "name": "Mangala Yantra",
+      "type": "Spell",
+      "cost": {
+        "Good": 1
+      },
+      "ability": {
+        "name": "Bless",
+        "text": "Give a friendly card a +1 attack and +1 life boost for 1 turn."
+      },
+      "rarity": "Common",
+      "flavour": "The Mangala Yantra is a symbol of good fortune and prosperity, bringing blessings to those who possess it."
+    },
+    {
+      "id": "yakshas-fury",
+      "name": "Yaksha's Fury",
+      "type": "Spell",
+      "cost": {
+        "Bad": 2
+      },
+      "ability": {
+        "name": "Damage",
+        "text": "Deal 2 damage to all opponent's cards."
+      },
+      "rarity": "Common",
+      "flavour": "The Yaksha warriors are known for their ferocity in battle, striking fear into the hearts of their enemies."
+    },
+    {
+      "id": "rakshas-curse",
+      "name": "Raksha's Curse",
+      "type": "Spell",
+      "cost": {
+        "Bad": 1
+      },
+      "ability": {
+        "name": "Curse",
+        "text": "Reduce an opponent's card's life by 2 for 1 turn."
+      },
+      "rarity": "Common",
+      "flavour": "The Raksha demons are feared for their ability to cast curses that bring harm to their enemies."
+    },
+    {
+      "id": "mayas-illusion",
+      "name": "Maya's Illusion",
+      "type": "Spell",
+      "cost": {
+        "Neutral": 1
+      },
+      "ability": {
+        "name": "Swap",
+        "text": "Swap the positions of two cards on the field."
+      },
+      "rarity": "Common",
+      "flavour": "The Maya are known for their ability to create powerful illusions, confusing and disorienting their enemies."
+    },
+    {
+      "id": "nagas-blessing",
+      "name": "Naga's Blessing",
+      "type": "Spell",
+      "cost": {
+        "Neutral": 1
+      },
+      "ability": {
+        "name": "Shield",
+        "text": "Give a friendly card a shield, absorbing 1 damage."
+      },
+      "rarity": "Common",
+      "flavour": "The Naga spirits are known for their ability to grant blessings and protection to those who seek their help."
+    },
+    {
+      "id": "ravanas-sword",
+      "name": "Ravana's Sword",
+      "type": "Demon",
+      "cost": {
+        "Bad": 3
+      },
+      "attack": 7,
+      "life": 10,
+      "ability": {
+        "name": "Strike",
+        "text": "Deal 3 damage to an opponent's card."
+      },
+      "rarity": "Rare"
+    },
+    {
+      "id": "kalis-blessing",
+      "name": "Kali's Blessing",
+      "type": "Spell",
+      "cost": {
+        "Good": 2
+      },
+      "ability": {
+        "name": "Heal",
+        "text": "Heal 5 life points to all friendly cards."
+      },
+      "rarity": "Super Rare"
+    },
+    {
+      "id": "buddhas-enlightenment",
+      "name": "Buddha's Enlightenment",
+      "type": "Spell",
+      "cost": {
+        "Good": 8
+      },
+      "ability": {
+        "name": "Victory",
+        "text": "Win the game immediately."
+      },
+      "rarity": "Ultra Rare"
+    },
+    {
+      "id": "athena",
+      "name": "Athena, Strategist",
+      "type": "Angel",
+      "realm": "Deva",
+      "cost": {
+        "Good": 3
+      },
+      "attack": 3,
+      "life": 6,
+      "ability": {
+        "name": "Aegis of Wisdom",
+        "text": "Shield all friendly units for 1 damage.",
+        "effect": "shield-all"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "apollo",
+      "name": "Apollo, Sun Healer",
+      "type": "Angel",
+      "realm": "Deva",
+      "cost": {
+        "Good": 4
+      },
+      "attack": 4,
+      "life": 5,
+      "ability": {
+        "name": "Golden Light",
+        "text": "Restore 2 life to all friendly units.",
+        "effect": "heal-all-2"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "guan-yin",
+      "name": "Guanyin, Mercy Incarnate",
+      "type": "Angel",
+      "realm": "Deva",
+      "cost": {
+        "Good": 5
+      },
+      "attack": 3,
+      "life": 8,
+      "ability": {
+        "name": "Merciful Guard",
+        "text": "Shield all friendly units for 1 damage.",
+        "effect": "shield-all"
+      },
+      "rarity": "Rare"
+    },
+    {
+      "id": "isis",
+      "name": "Isis, Mother of Magic",
+      "type": "Angel",
+      "realm": "Deva",
+      "cost": {
+        "Good": 4
+      },
+      "attack": 3,
+      "life": 6,
+      "ability": {
+        "name": "Life Restored",
+        "text": "Restore 2 life to all friendly units.",
+        "effect": "heal-all-2"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "thor",
+      "name": "Thor, Thunder Guardian",
+      "type": "Angel",
+      "realm": "Deva",
+      "cost": {
+        "Good": 6
+      },
+      "attack": 6,
+      "life": 7,
+      "ability": {
+        "name": "Thunderclap",
+        "text": "Deal 2 damage to all opposing units.",
+        "effect": "damage-all-2"
+      },
+      "rarity": "Super Rare"
+    },
+    {
+      "id": "ares",
+      "name": "Ares, War Incarnate",
+      "type": "Demon",
+      "realm": "Asura",
+      "cost": {
+        "Bad": 4
+      },
+      "attack": 5,
+      "life": 5,
+      "ability": {
+        "name": "War Cry",
+        "text": "Reduce all opposing unit attack by 1.",
+        "effect": "debuff-all-1"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "kali",
+      "name": "Kali, Devourer of Demons",
+      "type": "Demon",
+      "realm": "Asura",
+      "cost": {
+        "Bad": 5
+      },
+      "attack": 6,
+      "life": 6,
+      "ability": {
+        "name": "Ruin",
+        "text": "Deal 2 damage to all opposing units.",
+        "effect": "damage-all-2"
+      },
+      "rarity": "Rare"
+    },
+    {
+      "id": "seth",
+      "name": "Seth, Lord of Storms",
+      "type": "Demon",
+      "realm": "Asura",
+      "cost": {
+        "Bad": 4
+      },
+      "attack": 4,
+      "life": 6,
+      "ability": {
+        "name": "Sandstorm",
+        "text": "Deal 1 damage to all opposing units.",
+        "effect": "damage-all-1"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "fenrir",
+      "name": "Fenrir, Bound Wolf",
+      "type": "Demon",
+      "realm": "Asura",
+      "cost": {
+        "Bad": 6
+      },
+      "attack": 7,
+      "life": 6,
+      "ability": {
+        "name": "Savage Bite",
+        "text": "Deal 3 damage to the opposing unit in this slot.",
+        "effect": "damage-opposite-3"
+      },
+      "rarity": "Rare"
+    },
+    {
+      "id": "lu-bu",
+      "name": "Lu Bu, Heaven's Bane",
+      "type": "Demon",
+      "realm": "Asura",
+      "cost": {
+        "Bad": 5
+      },
+      "attack": 6,
+      "life": 5,
+      "ability": {
+        "name": "Battle Fury",
+        "text": "Deal 2 damage to the opposing unit in this slot.",
+        "effect": "damage-opposite-2"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "mulan",
+      "name": "Mulan, Steadfast Hero",
+      "type": "Human",
+      "realm": "Human Realm",
+      "cost": {
+        "Good": 2
+      },
+      "attack": 3,
+      "life": 4,
+      "ability": {
+        "name": "Rally",
+        "text": "Restore 1 life to all friendly units.",
+        "effect": "heal-all-1"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "sun-wukong",
+      "name": "Sun Wukong, Monkey King",
+      "type": "Human",
+      "realm": "Human Realm",
+      "cost": {
+        "Neutral": 3
+      },
+      "attack": 4,
+      "life": 4,
+      "ability": {
+        "name": "Cloud Step",
+        "text": "Move the opposing unit in this slot to an empty slot.",
+        "effect": "reposition-opposite"
+      },
+      "rarity": "Rare"
+    },
+    {
+      "id": "cleopatra",
+      "name": "Cleopatra, Queen of Egypt",
+      "type": "Human",
+      "realm": "Human Realm",
+      "cost": {
+        "Good": 3
+      },
+      "attack": 2,
+      "life": 5,
+      "ability": {
+        "name": "Royal Decree",
+        "text": "Reduce all opposing unit attack by 1.",
+        "effect": "debuff-all-1"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "odysseus",
+      "name": "Odysseus, Cunning Sailor",
+      "type": "Human",
+      "realm": "Human Realm",
+      "cost": {
+        "Neutral": 2
+      },
+      "attack": 3,
+      "life": 3,
+      "ability": {
+        "name": "Feint",
+        "text": "Move the opposing unit in this slot to an empty slot.",
+        "effect": "reposition-opposite"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "hattori-hanzo",
+      "name": "Hattori Hanzo, Shadow Blade",
+      "type": "Human",
+      "realm": "Human Realm",
+      "cost": {
+        "Bad": 3
+      },
+      "attack": 4,
+      "life": 3,
+      "ability": {
+        "name": "Swift Strike",
+        "text": "Deal 2 damage to the opposing unit in this slot.",
+        "effect": "damage-opposite-2"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "garuda",
+      "name": "Garuda, Sun Eagle",
+      "type": "Animal",
+      "realm": "Animal Realm",
+      "cost": {
+        "Neutral": 3
+      },
+      "attack": 4,
+      "life": 3,
+      "ability": {
+        "name": "Diving Talons",
+        "text": "Deal 2 damage to the opposing unit in this slot.",
+        "effect": "damage-opposite-2"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "fennec",
+      "name": "Ammit, Devourer of the Unworthy",
+      "type": "Animal",
+      "realm": "Animal Realm",
+      "cost": {
+        "Bad": 4
+      },
+      "attack": 5,
+      "life": 4,
+      "ability": {
+        "name": "Devouring Charge",
+        "text": "Deal 2 damage to the opposing unit in this slot.",
+        "effect": "damage-opposite-2"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "basilisk",
+      "name": "Basilisk, Stone-Eyed Serpent",
+      "type": "Animal",
+      "realm": "Animal Realm",
+      "cost": {
+        "Neutral": 3
+      },
+      "attack": 3,
+      "life": 5,
+      "ability": {
+        "name": "Petrifying Gaze",
+        "text": "Reduce all opposing unit attack by 1.",
+        "effect": "debuff-all-1"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "qilin",
+      "name": "Qilin, Auspicious Beast",
+      "type": "Animal",
+      "realm": "Animal Realm",
+      "cost": {
+        "Good": 4
+      },
+      "attack": 3,
+      "life": 6,
+      "ability": {
+        "name": "Gentle Presence",
+        "text": "Restore 2 life to all friendly units.",
+        "effect": "heal-all-2"
+      },
+      "rarity": "Rare"
+    },
+    {
+      "id": "cerberus",
+      "name": "Cerberus, Gate Warden",
+      "type": "Animal",
+      "realm": "Animal Realm",
+      "cost": {
+        "Bad": 5
+      },
+      "attack": 5,
+      "life": 6,
+      "ability": {
+        "name": "Threefold Bite",
+        "text": "Deal 3 damage to the opposing unit in this slot.",
+        "effect": "damage-opposite-3"
+      },
+      "rarity": "Rare"
+    },
+    {
+      "id": "raven",
+      "name": "Morrigan's Raven, Omen of War",
+      "type": "Ghost",
+      "realm": "Ghost/Preta Realm",
+      "cost": {
+        "Neutral": 2
+      },
+      "attack": 2,
+      "life": 4,
+      "ability": {
+        "name": "Omen",
+        "text": "Reduce all opposing unit attack by 1.",
+        "effect": "debuff-all-1"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "banshee",
+      "name": "Banshee, Keening Spirit",
+      "type": "Ghost",
+      "realm": "Ghost/Preta Realm",
+      "cost": {
+        "Neutral": 3
+      },
+      "attack": 3,
+      "life": 4,
+      "ability": {
+        "name": "Wail",
+        "text": "Deal 1 damage to all opposing units.",
+        "effect": "damage-all-1"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "headless-horseman",
+      "name": "Headless Horseman",
+      "type": "Ghost",
+      "realm": "Ghost/Preta Realm",
+      "cost": {
+        "Bad": 4
+      },
+      "attack": 4,
+      "life": 4,
+      "ability": {
+        "name": "Dread Charge",
+        "text": "Reduce all opposing unit attack by 1.",
+        "effect": "debuff-all-1"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "la-llorona",
+      "name": "La Llorona, Weeping Shade",
+      "type": "Ghost",
+      "realm": "Ghost/Preta Realm",
+      "cost": {
+        "Neutral": 3
+      },
+      "attack": 2,
+      "life": 5,
+      "ability": {
+        "name": "Cold Grief",
+        "text": "Deal 2 damage to the opposing unit in this slot.",
+        "effect": "damage-opposite-2"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "dullahan",
+      "name": "Dullahan, Death's Messenger",
+      "type": "Ghost",
+      "realm": "Ghost/Preta Realm",
+      "cost": {
+        "Bad": 5
+      },
+      "attack": 5,
+      "life": 4,
+      "ability": {
+        "name": "Final Omen",
+        "text": "Deal 3 damage to the opposing unit in this slot.",
+        "effect": "damage-opposite-3"
+      },
+      "rarity": "Rare"
+    },
+    {
+      "id": "hades",
+      "name": "Hades, King Below",
+      "type": "Demon",
+      "realm": "Hell Realm",
+      "cost": {
+        "Bad": 5
+      },
+      "attack": 4,
+      "life": 8,
+      "ability": {
+        "name": "Iron Resolve",
+        "text": "Restore 2 life to all friendly units.",
+        "effect": "heal-all-2"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "hel",
+      "name": "Hel, Keeper of the Dead",
+      "type": "Ghost",
+      "realm": "Hell Realm",
+      "cost": {
+        "Neutral": 4
+      },
+      "attack": 3,
+      "life": 7,
+      "ability": {
+        "name": "Grave Chill",
+        "text": "Deal 2 damage to all opposing units.",
+        "effect": "damage-all-2"
+      },
+      "rarity": "Rare"
+    },
+    {
+      "id": "osiris",
+      "name": "Osiris, Resurrected King",
+      "type": "Demon",
+      "realm": "Hell Realm",
+      "cost": {
+        "Good": 5
+      },
+      "attack": 4,
+      "life": 7,
+      "ability": {
+        "name": "Return to Life",
+        "text": "Restore 2 life to all friendly units.",
+        "effect": "heal-all-2"
+      },
+      "rarity": "Rare"
+    },
+    {
+      "id": "ereshkigal",
+      "name": "Ereshkigal, Queen of the Underworld",
+      "type": "Demon",
+      "realm": "Hell Realm",
+      "cost": {
+        "Bad": 4
+      },
+      "attack": 4,
+      "life": 6,
+      "ability": {
+        "name": "Underworld's Grasp",
+        "text": "Reduce all opposing unit attack by 1.",
+        "effect": "debuff-all-1"
+      },
+      "rarity": "Common"
+    },
+    {
+      "id": "anubis",
+      "name": "Anubis, Judge of Souls",
+      "type": "Demon",
+      "realm": "Hell Realm",
+      "cost": {
+        "Bad": 3
+      },
+      "attack": 3,
+      "life": 5,
+      "ability": {
+        "name": "Soul Verdict",
+        "text": "Deal 2 damage to the opposing unit in this slot.",
+        "effect": "damage-opposite-2"
+      },
+      "rarity": "Common"
+    }
   ]
 }
