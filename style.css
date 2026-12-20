@@ -5,3 +5,5 @@
 .attack-selected{display:none;width:100%;margin-bottom:6px;background:#675b43;color:#f4e5c3}.attack-selected.active{display:block}.handcard.selected{border-color:#efce83;box-shadow:0 0 0 2px #efce8350;transform:translateY(-3px)}
 
 .mechanic-icon{width:15px;height:15px;vertical-align:-3px;margin-right:3px}.hud span .mechanic-icon{width:13px;height:13px}
+
+.cost-row{display:flex;flex-wrap:wrap;gap:4px;margin:2px 0 6px}.cost{display:inline-flex;align-items:center;gap:3px;padding:3px 5px;border-radius:3px;font-size:8px;font-weight:bold;letter-spacing:.04em;white-space:nowrap}.cost img{display:inline-block;width:12px;height:12px;max-width:12px;max-height:12px;object-fit:contain}.cost.good{background:#493d21;color:#f1d382}.cost.bad{background:#4a2925;color:#f18b70}.cost.neutral{background:#283d4a;color:#9ed8e4}.cost.neutral b{display:inline-grid;place-items:center;width:12px;height:12px;border-radius:50%;background:#9ed8e4;color:#192630;font-size:8px}.handcard{min-width:122px}.handcard small{display:block}
