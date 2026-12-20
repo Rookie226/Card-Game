@@ -1,0 +1,33 @@
+{
+  "source": "Game Mechanics .xlsx",
+  "intents": [
+    {"name":"Sacrifice","description":"Kill a friendly unit","type":"Kill","resolve":"Sin"},
+    {"name":"Protect","description":"Deny a unit from being damaged (Including combat)","resolve":"Merit"},
+    {"name":"Smite or Banish?","description":"Remove a unit from play","resolve":"Merit"},
+    {"name":"Cure","description":null,"resolve":"Merit"},
+    {"name":"Posses","description":null,"resolve":"Sin"},
+    {"name":"Relinquish","description":"Remove all debuffs and negative keywords","resolve":"Merit"},
+    {"name":"Disarm","description":"Set units attack to zero","type":"Disable","resolve":"None"},
+    {"name":"Silance","description":"Disable a units ability, buffs and keywords","type":"Disable","resolve":"None"},
+    {"name":"Petrify","description":"Unit cannot attack or defend this round","type":"Immobalise","resolve":"Sin"},
+    {"name":"Preserve","description":"Prevent a unit from dying (cannot go below 1 health or be killed)","resolve":"Merit"},
+    {"name":"Mercy","description":"Prevent a unit from being targeted","resolve":"Merit"},
+    {"name":"Nullify","description":null,"resolve":"None"},
+    {"name":"None Combat Damange","description":"Out of combat damange to unit/s","resolve":"Sin"},
+    {"name":"None Combat Strike","description":"Out of combat strike to unit/s","resolve":"None"},
+    {"name":"Consume","description":"Take some of a units states","resolve":null}
+  ],
+  "realms": [
+    {"name":"Deva (Heavenly Realm)","theme":"Light, Divine Blessings, Protection, Healing","characters":"Gods, Celestial Beings, Spirits of Wisdom","focus":"Buffs, healing, protection from attacks, and transcendence cards that give extra victory points or energy boosts"},
+    {"name":"Asura (Demonic Realm)","theme":"War, Fury, Revenge, Chaos","characters":"Demons, War Gods, Chaotic Spirits","focus":"Aggressive damage-dealing, forced discard mechanics, and abilities that grow stronger the more damage they receive"},
+    {"name":"Human Realm","theme":"Balance, Strategy, Resourcefulness","characters":"Heroes, Warriors, Scholars, Artists","focus":"Balanced stats with resource manipulation; karma and deckbuilding interaction, swapping or reordering cards"},
+    {"name":"Animal Realm","theme":"Instinct, Survival, Strength","characters":"Mythical Creatures, Beast Lords, Elemental Spirits","focus":"Fast raw damage; bonuses for revealing cards from hand or having no cards left"},
+    {"name":"Ghost/Preta Realm","theme":"Hunger, Despair, Haunting","characters":"Restless Spirits, Cursed Souls","focus":"Debuffs, curses, draining karma, indirect attacks on resources"},
+    {"name":"Hell Realm","theme":"Suffering, Endurance, Torment","characters":"Tormented Souls, Demons of Punishment","focus":"High endurance, destruction punishments, resurrection from defeat"}
+  ],
+  "keywords": [
+    {"name":"Faded","description":"Unit cannot block or be killed in combat"},
+    {"name":"Overpower","description":"If the Power of an attacking unit exceeds the defending unit's Health, excess damage goes to the defender's lifeforce"},
+    {"name":"Astonish","description":"Attacker strikes defender first. If defender survives, it strikes back"}
+  ]
+}

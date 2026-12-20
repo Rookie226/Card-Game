@@ -1,0 +1,13 @@
+{
+  "maxLife": 20,
+  "startingKarma": {"Good":3,"Bad":3,"Neutral":0},
+  "karmaPerTurn": {"Good":1,"Bad":1,"Neutral":0},
+  "startingHand": 5,
+  "maxHand": 10,
+  "fieldSlots": 4,
+  "unitsPerTurn": 1,
+  "spellsPerTurn": 1,
+  "features": {"karmaShifts":false,"karmaBalance":false,"realms":false,"intents":false,"keywords":false},
+  "actionKarma": {"heal":1,"protect":1,"successfulDefense":1,"support":1,"damageDealt":1,"destroyUnit":1,"neutralize":1,"swap":1,"reposition":1,"utility":1},
+  "assumptions": {"costPayment":"Costs are deducted from the matching karma pool; Neutral spends one Good and one Bad per Neutral point.","karmaGrowth":"Karma pools do not have a cap.","combat":"Attackers deal damage equal to attack; surviving defenders counterattack with their attack.","draw":"Draw up to five at the start of each turn, including the opening turn; empty deck draws nothing.","rows":"The field has one row, so row-movement effects are treated as repositioning to an empty slot.","unitAbility":"Abilities resolve once on summon; unsupported targeting text resolves only if a valid target exists.","incompleteIntents":"Incomplete spreadsheet intents remain reference data and are not executable rules."}
+}

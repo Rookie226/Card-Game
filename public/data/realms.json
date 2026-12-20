@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Deva (Heavenly Realm)",
+    "theme": "Light, Divine Blessings, Protection, Healing",
+    "characters": "Gods, Celestial Beings, Spirits of Wisdom",
+    "focus": "Buffs, healing, protection from attacks, and transcendence cards that give extra victory points or energy boosts"
+  },
+  {
+    "name": "Asura (Demonic Realm)",
+    "theme": "War, Fury, Revenge, Chaos",
+    "characters": "Demons, War Gods, Chaotic Spirits",
+    "focus": "Aggressive damage-dealing, forced discard mechanics, and abilities that grow stronger the more damage they receive"
+  },
+  {
+    "name": "Human Realm",
+    "theme": "Balance, Strategy, Resourcefulness",
+    "characters": "Heroes, Warriors, Scholars, Artists",
+    "focus": "Balanced stats with resource manipulation; karma and deckbuilding interaction, swapping or reordering cards"
+  },
+  {
+    "name": "Animal Realm",
+    "theme": "Instinct, Survival, Strength",
+    "characters": "Mythical Creatures, Beast Lords, Elemental Spirits",
+    "focus": "Fast raw damage; bonuses for revealing cards from hand or having no cards left"
+  },
+  {
+    "name": "Ghost/Preta Realm",
+    "theme": "Hunger, Despair, Haunting",
+    "characters": "Restless Spirits, Cursed Souls",
+    "focus": "Debuffs, curses, draining karma, indirect attacks on resources"
+  },
+  {
+    "name": "Hell Realm",
+    "theme": "Suffering, Endurance, Torment",
+    "characters": "Tormented Souls, Demons of Punishment",
+    "focus": "High endurance, destruction punishments, resurrection from defeat"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Faded",
+    "description": "Unit cannot block or be killed in combat"
+  },
+  {
+    "name": "Overpower",
+    "description": "If the Power of an attacking unit exceeds the defending unit's Health, excess damage goes to the defender's lifeforce"
+  },
+  {
+    "name": "Astonish",
+    "description": "Attacker strikes defender first. If defender survives, it strikes back"
+  }
+]

@@ -1,0 +1,1 @@
+export const createAI=({game,delay=450})=>({async takeTurn(){const p=game.state.players[1];for(let i=0;i<p.field.length;i++){const u=p.field[i];if(u?.canAttack){await new Promise(r=>setTimeout(r,delay));game.attack(i)}}await new Promise(r=>setTimeout(r,delay));game.endTurn();return true}});
