@@ -261,10 +261,10 @@
       "type": "Angel",
       "realm": "Deva",
       "cost": {
-        "Good": 3
+        "Good": 2
       },
       "attack": 3,
-      "life": 6,
+      "life": 5,
       "ability": {
         "name": "Aegis of Wisdom",
         "text": "Shield all friendly units for 1 damage.",
@@ -278,9 +278,9 @@
       "type": "Angel",
       "realm": "Deva",
       "cost": {
-        "Good": 4
+        "Good": 3
       },
-      "attack": 4,
+      "attack": 3,
       "life": 5,
       "ability": {
         "name": "Golden Light",
@@ -295,10 +295,10 @@
       "type": "Angel",
       "realm": "Deva",
       "cost": {
-        "Good": 5
+        "Good": 4
       },
       "attack": 3,
-      "life": 8,
+      "life": 7,
       "ability": {
         "name": "Merciful Guard",
         "text": "Shield all friendly units for 1 damage.",
@@ -312,7 +312,7 @@
       "type": "Angel",
       "realm": "Deva",
       "cost": {
-        "Good": 4
+        "Good": 3
       },
       "attack": 3,
       "life": 6,
@@ -329,9 +329,9 @@
       "type": "Angel",
       "realm": "Deva",
       "cost": {
-        "Good": 6
+        "Good": 5
       },
-      "attack": 6,
+      "attack": 5,
       "life": 7,
       "ability": {
         "name": "Thunderclap",
@@ -603,7 +603,7 @@
       "cost": {
         "Neutral": 2
       },
-      "attack": 2,
+      "attack": 3,
       "life": 4,
       "ability": {
         "name": "Omen",
@@ -620,7 +620,7 @@
       "cost": {
         "Neutral": 3
       },
-      "attack": 3,
+      "attack": 4,
       "life": 4,
       "ability": {
         "name": "Wail",
@@ -637,7 +637,7 @@
       "cost": {
         "Bad": 4
       },
-      "attack": 4,
+      "attack": 5,
       "life": 4,
       "ability": {
         "name": "Dread Charge",
@@ -654,7 +654,7 @@
       "cost": {
         "Neutral": 3
       },
-      "attack": 2,
+      "attack": 3,
       "life": 5,
       "ability": {
         "name": "Cold Grief",
@@ -671,7 +671,7 @@
       "cost": {
         "Bad": 5
       },
-      "attack": 5,
+      "attack": 6,
       "life": 4,
       "ability": {
         "name": "Final Omen",
@@ -689,7 +689,7 @@
         "Bad": 5
       },
       "attack": 4,
-      "life": 8,
+      "life": 6,
       "ability": {
         "name": "Iron Resolve",
         "text": "Restore 2 life to all friendly units.",
@@ -706,7 +706,7 @@
         "Neutral": 4
       },
       "attack": 3,
-      "life": 7,
+      "life": 5,
       "ability": {
         "name": "Grave Chill",
         "text": "Deal 2 damage to all opposing units.",
@@ -722,8 +722,8 @@
       "cost": {
         "Good": 5
       },
-      "attack": 4,
-      "life": 7,
+      "attack": 3,
+      "life": 6,
       "ability": {
         "name": "Return to Life",
         "text": "Restore 2 life to all friendly units.",
@@ -739,8 +739,8 @@
       "cost": {
         "Bad": 4
       },
-      "attack": 4,
-      "life": 6,
+      "attack": 3,
+      "life": 4,
       "ability": {
         "name": "Underworld's Grasp",
         "text": "Reduce all opposing unit attack by 1.",
@@ -757,7 +757,7 @@
         "Bad": 3
       },
       "attack": 3,
-      "life": 5,
+      "life": 4,
       "ability": {
         "name": "Soul Verdict",
         "text": "Deal 2 damage to the opposing unit in this slot.",
