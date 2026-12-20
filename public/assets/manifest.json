@@ -1,6 +1,7 @@
 {
   "assets": {
     "cardArtPattern": "cards/art/{id}.png",
+    "realmArtAtlas": "cards/realm-artwork-atlas.png",
     "backgrounds": [],
     "textures": [],
     "models": [],
